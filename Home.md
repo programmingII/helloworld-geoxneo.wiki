@@ -44,3 +44,24 @@ Porn sites are excluded
 
 # GITHUT 2.0 Metodology
 The language percentage distribution in the line chart shows the top 10 languages since 2012/Q2. The ranking table shows the top 50 languages based on the last quarter, while the trend is calculated as difference from the same quarter of the year before. The percentage gives the actual fraction of Pull Requests, Pushes, ... in relation to the top 50 languages shown in the table, consequently summing up all fractions in the table results in 100%. The change shows the difference of the percentage compared to last years value, as for example year 2016 percentage plus year 2017 change equals 2017 percentage. The trend arrows indicate the change in ranking. Two up arrows stands for more than three ranks up within one year. No arrow indicates that nothing has changed, consequently one up arrow fills the gap. The down arrow definition is analogue. Please note that it is possible that the ranking shown in the table does not match the chart ranking, since they are calculated over a different time period (quarter vs. full history). 
+
+## Objeto
+En el paradigma de programación orientada a objetos (POO, o bien OOP en inglés), un objeto es una unidad dentro de un programa de computadores que consta de un estado y de un comportamiento, que a su vez constan respectivamente de datos almacenados y de tareas realizables durante el tiempo de ejecución. Un objeto puede ser creado instanciando una clase, como ocurre en la programación orientada a objetos, o mediante escritura directa de código y la replicación de otros objetos, como ocurre en la programación basada en prototipos.
+## Características de los objetos son:
+
+### Identidad
+### Comportamiento
+### Estado
+
+# Modificadores JAVA
+## DEFAULT:
+Si no elegimos ningún modificador, se usa el de por defecto, que sólo puede ser accedido por clases que están en el mismo paquete.
+
+## PUBLIC:
+Este nivel de acceso permite a acceder al elemento desde cualquier clase, independientemente de que esta pertenezca o no al paquete en que se encuentra el elemento.
+
+## PRIVATE:
+Es el modificador más restrictivo y especifica que los elementos que lo utilizan sólo pueden ser accedidos desde la misma clase en la que se encuentran. Este modificador sólo puede utilizarse sobre los miembros de una clase y sobre interfaces y clases internas, no sobre clases o interfaces de primer nivel, dado que esto no tendría sentido.
+
+## PROTECTED:
+Indica que los elementos sólo pueden ser accedidos desde su mismo paquete y desde cualquier clase que extienda la clase en que se encuentra, independientemente de si esta se encuentra en el mismo paquete o no. Este modificador, como private, no tiene sentido a nivel de clases o interfaces no internas.
